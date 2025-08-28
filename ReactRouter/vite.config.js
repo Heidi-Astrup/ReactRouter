@@ -9,7 +9,7 @@ export default defineConfig(({ command }) => {
   };
 
   if (command !== "serve") {
-    config.base = "/ReactRouter/"; // 👈 Replace with your repository name
+    config.base = "./ReactRouter/"; // 👈 Replace with your repository name
   }
 
   return config;
