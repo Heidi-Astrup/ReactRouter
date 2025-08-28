@@ -6,7 +6,7 @@ import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <BrowserRouter basename={import.meta.env.DEV ? "/" : "./ReactRouter/"}>
+    <BrowserRouter basename={import.meta.env.DEV ? "/" : "/ReactRouter/"}>
       <App />
     </BrowserRouter>
   </StrictMode>
